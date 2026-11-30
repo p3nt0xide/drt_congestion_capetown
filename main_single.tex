@@ -344,7 +344,7 @@ To address this gap, we simulate the operation of a hypothetical large-scale sha
 By employing relative fleet sizing and pricing schemes this study establishes a scalable baseline that is independent of site-specific absolute values, facilitating direct transferability to other regions worldwide.
 \hypertarget{todo:abstract-transfer1}{}\timo{Abstract --- Transferability Claims: Statements like ``\dots facilitating direct transferability to other regions worldwide'' are dangerous. Remove or attenuate them.} \hypertarget{todo:abs-yanetsi-transfer}{}\yanetsi{'Transferability is to big of a word'}
 Our findings show that DRT can reduce citywide congestion by up to 28.2\,\% (up to 50\,\% in buffer areas), demonstrating its potential to alleviate traffic bottlenecks.
-Critically, it facilitated multi-modal trips, increasing overall public transport usage without significant cannibalization.\hypertarget{todo:abs-sig}{}\alex{Check ``significant'': replace (e.g., substantial/notable) or back up with statistical test.}
+Critically, it facilitated multi-modal trips, increasing overall public transport usage without noticable cannibalization.
 Effectiveness was maximized by competitive pricing and larger fleets, with shared rides (between 25\,\% and 40\,\% of DRT trips) mitigating dead mileage.
 While our simulation results demonstrate substantial congestion relief under the assumption of rational mode-choice responses, real-world adoption in Cape Town may be moderated by socio-behavioural barriers.
 Persistent distrust in shared systems, heightened concerns over personal safety, and the entrenched social status of private car ownership often lead commuters to prefer private vehicles even under severe congestion.
@@ -358,7 +358,7 @@ Acknowledging these factors, this study nonetheless provides policy-relevant rec
 
 \RevieweroneRTBM{Reviewer summary note pasted at Highlights: (1) Point out weaknesses of existing simulation approaches in Intro/Lit Review and highlight advantages of simulation models. (2) Theoretically describe PT cannibalization and show how the ABM model structure fits to simulate it. (3) Carefully elaborate on congestion and PT cannibalization beyond a simple mode choice set, including communication methods as an emerging DRT characteristic. (4) Provide better details on data collection and treatment to mitigate large-scale study biases.}
 \item \hypertarget{todo:rev1-summary}{}DRT reduced citywide congestion by up to 28.2\%, with buffer areas experiencing reductions of up to 50\%, demonstrating its potential to alleviate urban traffic bottlenecks.
-\item DRT facilitates multi-modal trips, increasing public transport usage without significant cannibalization, supporting sustainable urban mobility in Cape Town.\hypertarget{todo:hl-sig}{}\alex{Check ``significant'': replace or back up with statistical test.}
+\item DRT facilitates multi-modal trips, increasing public transport usage without profound cannibalization, supporting sustainable urban mobility in Cape Town.
 \item Average car travel trip times decreased by 12--17 minutes, but public transport trips in service areas saw increases, highlighting the need for operational optimization.
 \item Competitive pricing and larger fleets maximize DRT’s effectiveness, with shared rides (25--40\% of trips) offsetting dead mileage caused by re-allocation of empty DRT vehicles.
 \item The study analyzes the spatial distribution of congestion changes following DRT introduction, revealing pronounced relief in the CBD and buffer zones while highlighting varying impacts across service areas.
@@ -417,7 +417,7 @@ Agent-based models (ABM), for example, can be constructed to experiment with and
 \absatz
 Against this backdrop, this paper investigates the potential effects of introducing a large-scale DRT system in Cape Town, South Africa, on congestion dynamics.\hypertarget{todo:intro-gap}{}\leif{Not precise enough. It is missing the actual research gap and the value-added of this paper and how it is done precisely.}
 Utilizing the Multi-Agent Transport Simulation (MATSim) framework, we rigorously test the sensitivity of the system through scenarios focused on critical operational and economic parameters, including varying fleet sizes, pricing strategies, and service designs.
-We hypothesize that DRT has the potential to significantly reduce congestion due to a decrease in private car use.\hypertarget{todo:intro-sig}{}\alex{Check ``significantly'': replace or back up with statistical test.}
+We hypothesize that DRT has the potential to substantially reduce congestion due to a decrease in private car use.
 The remainder of this article is structured as follows: first, we present a literature overview and, subsequently, lay out the model setup and parametrization of our scenario designs.
 We then present simulation results, followed by a discussion of the policy implications, before outlining avenues for future research.
 
@@ -943,7 +943,7 @@ Nevertheless, as observed in Figure \ref{fig:x_6}, congestion still decreases, s
 
 The introduction of DRT also prompted notable shifts in mode choice.
 Figure \ref{fig:x_7} displays the relative occurrences of selected mode shifts across all mode changes in each scenario.
-There is no significant cannibalization of public transport by DRT.\hypertarget{todo:res-sig-cannib}{}\alex{Check ``significant'': replace or back up with statistical test.}
+There is no profound cannibalization of public transport by DRT.
 In most configurations, while larger DRT fleets attract some public transport users to switch to DRT, this is counterbalanced by a more substantial shift from car users to public transport, often resulting in a net increase in public transport usage.
 This finding aligns with \citet{miskolczi2021urban}, who noted enhanced connectivity in sustainable transport networks through DRT.\hypertarget{todo:res-cite-miskolczi}{}\alex{Check miskolczi2021urban (scenario review, not an empirical DRT connectivity study).}
 At a fixed pricing level, fleet size has a negligible impact on the attractiveness of DRT for public transport users, suggesting that pricing plays a more critical role in mode choice for this group.
@@ -995,7 +995,7 @@ This significant improvement in the CBD underscores the potential of DRT to alle
 
 The introduction of DRT also impacted travel times across different modes and geographic areas, a key factor influencing user experience and mode choice.
 Figure \ref{fig:x_12} illustrates the median travel time changes for car and public transport trips in the median DRT scenario compared to the baseline.
-Across all geographic regions, median car travel times decreased significantly, with reductions ranging from 12 to 17 minutes.\hypertarget{todo:res-sig-tt}{}\alex{Check ``significantly'': replace or back up with statistical test.}
+Across all geographic regions, median car travel times decreased notably, with reductions ranging from 12 to 17 minutes.
 This aligns with the substantial congestion reductions observed in Figure \ref{fig:x_6} and Figure \ref{fig:x_10}, particularly in the buffer area (up to 50\,\% reduction), where alleviated bottlenecks likely contribute to faster car trips.
 For public transport, the effects are mixed.
 Trips with an origin or destination within the DRT service area saw median travel times reduced by nearly 15 minutes, possibly due to decreased road congestion benefiting bus and minibus operations, as seen in the CBD’s 41\,\% congestion reduction (Figure \ref{fig:x_11}).
@@ -1028,7 +1028,7 @@ Across 60 scenarios, DRT consistently decreased congestion, with the most effect
 Notably, DRT not only reduced the number of private cars on the road but also improved traffic flow efficiency, as evidenced by congestion reductions often exceeding the decrease in vehicle numbers.
 This suggests that the benefits of DRT extend beyond mere vehicle substitution, likely through optimized routing and increased vehicle occupancy via shared rides.
 \absatz
-The analysis of mode choice shifts reveals that DRT does not significantly cannibalize public transport.\hypertarget{todo:disc-sig-cannib}{}\alex{Check ``significantly'': replace or back up with statistical test.}
+The analysis of mode choice shifts reveals that DRT does not notably cannibalize public transport.
 Instead, it often leads to a net increase in public transport usage by facilitating multi-modal trips and attracting former car users.
 This finding is crucial for Cape Town, where public transport is overburdened, and reducing car dependency is a priority.
 DRT could add capacity that public transport does not provide, and at the same time substitute private cars.
@@ -1041,7 +1041,7 @@ Future iterations of the model could incorporate ride-hailing to simulate compet
 \absatz
 Geographically, the buffer areas around DRT service zones experienced the largest congestion reductions, indicating that DRT can alleviate traffic bottlenecks at the edges of high-car-demand areas.
 Within service areas, congestion occasionally increased in expensive DRT scenarios, underscoring the importance of competitive pricing to ensure adoption and effectiveness.
-The scenario analysis highlights DRT’s potential to significantly reduce congestion in critical areas like the CBD, where traffic issues are most acute.\hypertarget{todo:disc-sig-cbd}{}\alex{Check ``significantly'': replace or back up with statistical test.}
+The scenario analysis highlights DRT’s potential to notably reduce congestion in critical areas like the CBD, where traffic issues are most acute.
 This targeted impact suggests that strategically deploying DRT in high-traffic zones can yield substantial benefits for urban mobility.
 \absatz
 While our study provides valuable insights into DRT's potential in Cape Town, several limitations should be acknowledged.
