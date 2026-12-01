@@ -380,31 +380,31 @@ Demand Responsive Transport \sep Transport Systems \sep Congestion \sep Overburd
 \hypertarget{todo:intro-overall}{}\section*{Introduction}
 \leif{Overall: good and valid points, but not specific and clear enough towards research gap and paper contributions.}
 
-The relationship between urbanization and economic development has been widely studied \citep{ritchie2018urbanization}.
-Infrastructure, transport, and institutions play a crucial role in steering this nexus \citep{rodrigue2020geography}.
+The relationship between urbanization and economic development has been widely studied \citep{ritchieUrbanization2018}.
+Infrastructure, transport, and institutions play a crucial role in steering this nexus \citep{rodrigueGeographyTransportSystems2020}.
 \absatz
 Currently, the Global South exhibits the highest urbanization rates globally.\hypertarget{todo:intro-source}{}\leif{Source?}
 Due to systemic underinvestment in public transport infrastructure, car dependency, ownership, and use are simultaneously rising, leading to high levels of traffic congestion.
 Traffic congestion has high opportunity costs, including increased transaction costs and productive hours spent driving in traffic.
 These high congestion levels, in turn, increase emissions and other negative externalities, such as reduced social well-being and worsened socioeconomic inequality.\hypertarget{todo:intro-cite-wang}{}\alex{Add valid citation for congestion externalities (emissions, well-being, socioeconomic inequality); removed erroneous Wang2019-ge (Northern Sea Route ports).}
-Also, they are negatively affecting many sectors of these developing economies through distorted freight supply chains \citep{jabbarpour2018applications, miskolczi2021urban} and can spill over beyond individuals to city-wide stagnation and thus hinder national development.
-As such, the issue of congestion has a high priority on the political agenda in these cities \citep{costa2017urban, miskolczi2021urban, perveen2017evaluating}.\hypertarget{todo:intro-cite-miskolczi}{}\alex{Check miskolczi2021urban citations in this paragraph (scenario review; verify freight supply chains and political agenda claims).}
+Also, they are negatively affecting many sectors of these developing economies through distorted freight supply chains \citep{jabbarpourApplicationsComputationalIntelligence2018, miskolcziUrbanMobilityScenarios2021} and can spill over beyond individuals to city-wide stagnation and thus hinder national development.
+As such, the issue of congestion has a high priority on the political agenda in these cities \citep{costaUrbanMobilityIndexes2017, miskolcziUrbanMobilityScenarios2021, perveenEvaluatingTransportExternalities2017}.\hypertarget{todo:intro-cite-miskolczi}{}\alex{Check miskolczi2021urban citations in this paragraph (scenario review; verify freight supply chains and political agenda claims).}
 These challenges are particularly pronounced in rapidly growing African metropolises such as Cape Town, South Africa, which consistently ranks among the most congested cities worldwide.
-According to the 2023 INRIX Global Traffic Scorecard, Cape Town ranked 9th globally out of 100 urban areas, with drivers losing an average of 83 extra hours in traffic annually \citep{inrix2023scorecard}.
+According to the 2023 INRIX Global Traffic Scorecard, Cape Town ranked 9th globally out of 100 urban areas, with drivers losing an average of 83 extra hours in traffic annually \citep{inrixresearchGlobalTrafficScorecard2024}.
 \absatz
 Solutions to reduce congestion are varied, and require systems thinking to mitigate congestion, whilst maintaining equitable levels of accessibility for all.
 One potentially useful transport system innovation that can help developing cities address congestion is Demand-Responsive Transport (DRT), a technology-enabled shared mobility service.
-DRT is typically seen as a helpful addition to developed country transport systems \citep{Ben-dor, engelhardt2019quantifying, schluter2021impact, Kaddoura.2020,maggi2021price, miskolczi2021urban, zwick2021ride, article}.
+DRT is typically seen as a helpful addition to developed country transport systems \citep{ben-dorDeterminingOptimalFleet2019, engelhardtQuantifyingBenefitsAutonomous2019, schluterImpactAssessmentAutonomous2021, kaddouraImpactPricingService2020, maggiPricebasedMotivationbasedPolicies2021, miskolcziUrbanMobilityScenarios2021, zwickRidePoolingEfficiencyLarge2021, viergutzDemandResponsiveVs2019}.
 The rationale behind the effect of DRT on congestion alleviation is its ability to increase the average occupancy rate of vehicles by dynamically consolidating multiple individual trips into fewer shared vehicle journeys.
 This mechanism directly reduces the vehicle miles traveled (VMT) compared to unshared private car trips or conventional ride-hailing services, especially during peak hours.
 Unlike traditional public transport, a DRT operation is not bound to fixed routes or predetermined schedules.\hypertarget{todo:intro-drt-setup}{}\leif{It depends on the service setup.}\hypertarget{todo:intro-drt-setup-alex}{}\alex{Discuss with Leif}
-Instead, its core characteristics revolve around flexibility and efficiency \citep{ronald2015simulating}.
+Instead, its core characteristics revolve around flexibility and efficiency \citep{ronaldSimulatingDemandresponsiveTransportation2015}.
 This efficiency stems from dynamic routing and scheduling, where vehicles do not operate over a fixed route or on a fixed schedule, allowing the service to adapt in real-time to demand.
 Furthermore, DRT utilizes shared journeys, typically involving dispatching a single vehicle to pick up multiple passengers at different points and transporting them to various destinations, often interrupting the route to accommodate new requests.
 \absatz
 To this day, however, the large-scale introduction of DRT fleets into real-world traffic dynamics of the Global South remains a purely theoretical consideration.
 Hence, the expected benefits of its adoption rest on the assumption that travellers will respond rationally to improved DRT availability and attractive pricing schemes.
-In practice, mode-choice decisions in Cape Town – and many Global South cities – are to a substantial degree shaped by non-monetary factors such as distrust in shared systems, known as ‘sharing anxiety’, and a strong preference for the perceived autonomy and security of private cars, even when stuck in congestion \citep{Dolins2021, Lavieri.2019}.
+In practice, mode-choice decisions in Cape Town – and many Global South cities – are to a substantial degree shaped by non-monetary factors such as distrust in shared systems, known as ‘sharing anxiety’, and a strong preference for the perceived autonomy and security of private cars, even when stuck in congestion \citep{dolinsSharingAnxietyDrivers2021, lavieriModelingIndividualsWillingness2019}.
 While these socio-behavioural barriers are difficult to quantify, simulating a DRT system’s physical and economic performance remains a crucial first step to benchmark the theoretical potential of DRT.
 Agent-based models (ABM), for example, can be constructed to experiment with and compare accurate outcomes for policies, making it the ideal tool to capture the decentralized, dynamic interactions between individual user choices (demand) and fleet operations (supply) necessary to accurately test DRT feasibility and its system-wide impact before costly deployment.
 \absatz
@@ -432,47 +432,47 @@ We then present simulation results, followed by a discussion of the policy impli
 \timo{Reviewer Comment 3 (Congestion \& Cannibalization Interplay): Elaborate on congestion, the phenomenon of public transport cannibalization, and how these two phenomena are intertwined.}
 
 Cape Town is the second-largest city in South Africa, and one of the most advanced cities in Africa.
-Its transportation system is characterised by high levels of household income spent on transport, long walking distances, waiting times and congestion \citep{StateofCT, jennings2015finding}.
-This is, at least in part, the result of urban sprawl, where most residents live on the periphery \citep{Turok2011, jennings2015finding} because of apartheid spatial planning \citep{Liphoto2025}.\hypertarget{todo:lit-sprawl}{}\leif{Would expect to be more diverse reasons as well.}
-Transport therefore occurs in a tidal pattern with most public transport trips occurring to and from the city centre \citep{Turok2011, jennings2015finding}.
+Its transportation system is characterised by high levels of household income spent on transport, long walking distances, waiting times and congestion \citep{cityofcapetownStateCapeTown2018, jenningsFindingOurBalance2015}.
+This is, at least in part, the result of urban sprawl, where most residents live on the periphery \citep{turokCapeTownCompetitiveness2011, jenningsFindingOurBalance2015} because of apartheid spatial planning \citep{liphotoCyclingRouteDirectness2025}.\hypertarget{todo:lit-sprawl}{}\leif{Would expect to be more diverse reasons as well.}
+Transport therefore occurs in a tidal pattern with most public transport trips occurring to and from the city centre \citep{turokCapeTownCompetitiveness2011, jenningsFindingOurBalance2015}.
 Public transport waiting times, and travel times are generally high in the city.
-\citet{hitge2015comparison} note the large difference in travel times between public transport and private transport in the city, affecting levels of accessibility.
-Compared to many other cities on the continent, public transport in South African cities is characterised by a unique modal mix of scheduled fixed-route public transport systems (passenger rail services and scheduled bus services) and a paratransit system, comprising unscheduled, semi-regulated modes \citep{Ryseck2024}.
-The paratransit modes cater to more than 70\,\% of the public transport modal split in the city despite service quality issues, such as overcrowding, safety and unreliability, amongst others \citep{Ferro2024}.
+\citet{hitgeComparisonTravelTime2015} note the large difference in travel times between public transport and private transport in the city, affecting levels of accessibility.
+Compared to many other cities on the continent, public transport in South African cities is characterised by a unique modal mix of scheduled fixed-route public transport systems (passenger rail services and scheduled bus services) and a paratransit system, comprising unscheduled, semi-regulated modes \citep{ryseckMethodologicalApplicationCapability2024}.
+The paratransit modes cater to more than 70\,\% of the public transport modal split in the city despite service quality issues, such as overcrowding, safety and unreliability, amongst others \citep{ferroHybridUrbanTransport2013}.
 In addition, ride-hailing services including Uber and Bolt, also serve a portion of the population.
 \absatz
-A transport survey in the Western Cape Province by Statistics South Africa reveals that many Cape Town residents (14.8\,\%) cite congestion as the main traffic problem they experience \citep{StatsSAreport}.
-Travel time was the most common determinant of transport mode choice (32.5\,\%) in the 2013 National Household Travel Survey \citep{StatsSA14}.
+A transport survey in the Western Cape Province by Statistics South Africa reveals that many Cape Town residents (14.8\,\%) cite congestion as the main traffic problem they experience \citep{statssaNationalHouseholdTravel2022}.
+Travel time was the most common determinant of transport mode choice (32.5\,\%) in the 2013 National Household Travel Survey \citep{statssaNationalHouseholdTravel2014}.
 These community survey results provide evidence that the experiences of city residents point to problems of congestion and a lack of public transport options.
-Public transport in Cape Town faces many challenges, such as, “overcrowding, slow journey times, poor modal integration, a lack of off-peak services, manual ticketing and an irregular timetable” \citep{TDCIP}.\hypertarget{todo:lit-quote-page}{}\leif{If it is a direct quote, update your reference accordingly (include page number).}
+Public transport in Cape Town faces many challenges, such as, “overcrowding, slow journey times, poor modal integration, a lack of off-peak services, manual ticketing and an irregular timetable” \citep{transportdirectorateCOMPREHENSIVEINTEGRATEDTRANSPORT2019}.\hypertarget{todo:lit-quote-page}{}\leif{If it is a direct quote, update your reference accordingly (include page number).}
 \absatz
-The problem of congestion is recognised by the transport authorities as costly in terms of time, money, and environmental impacts, and they have developed a “Congestion Management Plan” \citep{TDCIP}.
-\citet{jennings2015finding} also notes the long travel times experienced in Cape Town, and the problem of congestion experienced as traffic converges from surrounding areas on the CBD.
-2013 data showed that travel took 71\,\% longer than it would without congestion - these are large costs for a city to bear \citep{TDA}.
-The economic costs of congestion in Cape Town have been estimated to be equivalent to ZAR\,2.8\,billion or USD\,160\,million in 2018 \citep{IOL}.
-Infrastructure projects to deal with congestion alone have cost ZAR\,192\,million or USD\,11\,million, whilst the total for capacity improvement and running transport in the city is ZAR\,6.4\,billion or USD\,362\,million over 3 years \citep{TCT}.
+The problem of congestion is recognised by the transport authorities as costly in terms of time, money, and environmental impacts, and they have developed a “Congestion Management Plan” \citep{transportdirectorateCOMPREHENSIVEINTEGRATEDTRANSPORT2019}.
+\citet{jenningsFindingOurBalance2015} also notes the long travel times experienced in Cape Town, and the problem of congestion experienced as traffic converges from surrounding areas on the CBD.
+2013 data showed that travel took 71\,\% longer than it would without congestion - these are large costs for a city to bear \citep{tdaCityCapeTown2016}.
+The economic costs of congestion in Cape Town have been estimated to be equivalent to ZAR\,2.8\,billion or USD\,160\,million in 2018 \citep{iolTrafficCongestionCape2019}.
+Infrastructure projects to deal with congestion alone have cost ZAR\,192\,million or USD\,11\,million, whilst the total for capacity improvement and running transport in the city is ZAR\,6.4\,billion or USD\,362\,million over 3 years \citep{tctMONEYROADSPUBLIC2022}.
 These spending items reveal the city's estimation of the cost of congestion that they can address with their budget and the importance of efficient transport to the city.
 \absatz
-Moreover, accessibility\hypertarget{todo:lit-accessibility}{}\leif{It sounds like an enumeration of findings on transport in Cape Town. Maybe include fewer concepts, but explain them a bit better.} has been raised as a key framework for transport design and justice \citep{Access}.
-It is especially important in Cape Town, which has a history of discriminatory exclusionary policy that impacted city design and thus transport corridors \citep{Liphoto2025}.
+Moreover, accessibility\hypertarget{todo:lit-accessibility}{}\leif{It sounds like an enumeration of findings on transport in Cape Town. Maybe include fewer concepts, but explain them a bit better.} has been raised as a key framework for transport design and justice \citep{brusselAccessAccessibilityCritique2019}.
+It is especially important in Cape Town, which has a history of discriminatory exclusionary policy that impacted city design and thus transport corridors \citep{liphotoCyclingRouteDirectness2025}.
 Unemployment and spatial segregation in the city form an exclusionary combination that needs to be addressed with better transport and land use planning.
-\citet{Moyo} found that middle-income areas have more mixed land use, while poor areas remain homogenous.
+\citet{tamukamoyoAnalyzingTemporalLocation2018} found that middle-income areas have more mixed land use, while poor areas remain homogenous.
 \absatz
-The city of Cape Town is aiming to increase road capacity and public transport particularly for low-income areas in the coming years \citep{IDP}.\hypertarget{todo:lit-cite-idp}{}\alex{Fix IDP 2022--2027 URL in my\_ref.bib (currently links to IDP 2017--2022.pdf).}
+The city of Cape Town is aiming to increase road capacity and public transport particularly for low-income areas in the coming years \citep{idpCityCapeTown2022}.\hypertarget{todo:lit-cite-idp}{}\alex{Fix IDP 2022--2027 URL in my\_ref.bib (currently links to IDP 2017--2022.pdf).}
 The problem of congestion will likely persist even with these interventions, and DRT could be a useful complement to these efforts,\hypertarget{todo:lit-persist}{}\leif{Rephrase. Sounds like it won't help at all and DRT could contribute to that.} especially as they do not focus on affluent areas, which contribute large volumes of vehicles.
-\citet{byala2021redesigning} note that new mobility such as DRT can be incorporated into redesigning bus systems, this could be a beneficial exercise in the future of Cape Town’s traffic design as the city changes and grows and demand for efficient transport increases.
+\citet{byalaRedesigningTransitNetworks2021} note that new mobility such as DRT can be incorporated into redesigning bus systems, this could be a beneficial exercise in the future of Cape Town’s traffic design as the city changes and grows and demand for efficient transport increases.
 \absatz
 DRT systems could be a helpful addition to bridge the time and cost gap between public and private transport options in Cape Town, a space where shared mobility options are suitable.
 The basic idea of DRT is that of transport provided flexibly in response to user demand signals.
-\citet{butler2020smart} defines DRT as being able to change routes and or schedule depending on demand.
-DRT has been classified into several forms, and it overlaps with the categories of paratransit and shared mobility \citep{butler2020smart} (Figure~\ref{fig:drt_classification}).\hypertarget{todo:lit-viz}{}\leif{Could also be supported by a visualization.}
-The key to sharing is a higher utilization of goods by replacing permanent individual ownership with temporary on-demand access \citep{botsman2010s}.
-Whether it is classified together with sharing or not, the main idea is that DRT vehicles service many more users than a private car would \citep{munzel2018carsharing, butler2020smart}.
-It can either be area-based or line-based, with door-to-door stops \citep{vansteenwegen2022survey} or set stop points when it is stop-based.
-It can be ad-hoc, similar to existing minibus taxis, or centrally coordinated, such as the MOIA service in Hamburg, Germany \citep{KagerbauerKostorzWilkes2021_1000141282}.\hypertarget{todo:lit-moia}{}\leif{I think this could have been clarified before. Also, seems a bit repetitive.}
-In this paper, DRT refers to some real-time centrally coordinated DRT using app-based technology, as such technology is well suited for dynamic requests and routing \citep{zwick2021ride}.
-As DRT is known to specifically work in mixed land-use scenarios, it would make sense to first investigate the more affluent areas of Cape Town for DRT viability \citep{yu2019exploring}.
-Design of DRT could be incorporated or complement future transit system redesign in Cape Town \citep{byala2021redesigning}.
+\citet{butlerSmartUrbanMobility2020} defines DRT as being able to change routes and or schedule depending on demand.
+DRT has been classified into several forms, and it overlaps with the categories of paratransit and shared mobility \citep{butlerSmartUrbanMobility2020} (Figure~\ref{fig:drt_classification}).\hypertarget{todo:lit-viz}{}\leif{Could also be supported by a visualization.}
+The key to sharing is a higher utilization of goods by replacing permanent individual ownership with temporary on-demand access \citep{botsmanWhatsMineYours2010}.
+Whether it is classified together with sharing or not, the main idea is that DRT vehicles service many more users than a private car would \citep{munzelCarsharingBusinessModels2018, butlerSmartUrbanMobility2020}.
+It can either be area-based or line-based, with door-to-door stops \citep{vansteenwegenSurveyDemandresponsivePublic2022} or set stop points when it is stop-based.
+It can be ad-hoc, similar to existing minibus taxis, or centrally coordinated, such as the MOIA service in Hamburg, Germany \citep{kagerbauerRidepoolingModellierungGesamtverkehrs2021}.\hypertarget{todo:lit-moia}{}\leif{I think this could have been clarified before. Also, seems a bit repetitive.}
+In this paper, DRT refers to some real-time centrally coordinated DRT using app-based technology, as such technology is well suited for dynamic requests and routing \citep{zwickRidePoolingEfficiencyLarge2021}.
+As DRT is known to specifically work in mixed land-use scenarios, it would make sense to first investigate the more affluent areas of Cape Town for DRT viability \citep{yuExploringSpatialVariation2019}.
+Design of DRT could be incorporated or complement future transit system redesign in Cape Town \citep{byalaRedesigningTransitNetworks2021}.
 
 \begin{figure}[H]
 \centering
@@ -492,39 +492,39 @@ Design of DRT could be incorporated or complement future transit system redesign
 \end{tikzpicture}
 \captionsetup{width=.9\textwidth}
 \alex{replace figure}
-\caption{TO BE REPLACED, PLACEHOLDER: Conceptual positioning of DRT at the intersection of public transport, paratransit, and shared mobility (based on \citealp{butler2020smart}).}
+\caption{TO BE REPLACED, PLACEHOLDER: Conceptual positioning of DRT at the intersection of public transport, paratransit, and shared mobility (based on \citealp{butlerSmartUrbanMobility2020}).}
 \label{fig:drt_classification}
 \end{figure}
 
 \absatz
-The general need to improve transport in cities has been termed ‘smart urban mobility’\citep{butler2020smart} and is not limited to Cape Town.
-A literature review on urban mobility scenarios by \citet{miskolczi2021urban} found that the most likely outcome is a slow shift to emerging technologies of ride sharing, electric and self-driving vehicles by 2030.
+The general need to improve transport in cities has been termed ‘smart urban mobility’\citep{butlerSmartUrbanMobility2020} and is not limited to Cape Town.
+A literature review on urban mobility scenarios by \citet{miskolcziUrbanMobilityScenarios2021} found that the most likely outcome is a slow shift to emerging technologies of ride sharing, electric and self-driving vehicles by 2030.
 In this context, travel time is a key factor.
-Travel time is essential in decisions to use transport modes such as DRT \citep{reck2020shared}, and high fares do not necessarily deter use of public transport \citep{tyrinopoulos2013factors}.
+Travel time is essential in decisions to use transport modes such as DRT \citep{reckSharedMicromobilityZurich2020}, and high fares do not necessarily deter use of public transport \citep{tyrinopoulosFactorsAffectingModal2013}.
 Thus, prioritising efficient transport for lower congestion and time costs is a good priority, and aligns well with the expectation of the literature of a shift to an increased use of DRT and similar emerging technologies.
 \absatz
 However, the real-world implications of a large-scale DRT service on transportation system determinants like congestion remain unclear.
-\citet{butler2020smart} note the effects of DRT on congestion can be both positive and negative, because congestion is a complex phenomenon \citep{arnott1994economics}.
+\citet{butlerSmartUrbanMobility2020} note the effects of DRT on congestion can be both positive and negative, because congestion is a complex phenomenon \citep{arnottEconomicsTrafficCongestion1994}.
 Congestion frustrates drivers with high fuel costs and travel times.
-Those who use public transport often have long queues, overcrowding, and delays \citep{jennings2015finding}.
+Those who use public transport often have long queues, overcrowding, and delays \citep{jenningsFindingOurBalance2015}.
 DRT can decrease cars per passenger and increase traffic flow because of adaptive planning, but pick up and drop-off zones may also increase congestion, and vehicle numbers can increase with higher accessibility or preference for low-occupancy vehicles.
 These issues should be monitored in pilot studies after the simulation and tests are completed.
-Furthermore, land use and urban planning must be designed to complement purely mobility-focused solutions to obtain the most efficiency \citep{jabbarpour2018applications}.
-Small decreases in travel demand can have significant impacts on alleviating congestion and improving travel time \citep{vickrey1969congestion}.
-This, however, requires particular conditions, as congestion often occurs not only because of physical bottlenecks \citep{arnott1994economics}.
+Furthermore, land use and urban planning must be designed to complement purely mobility-focused solutions to obtain the most efficiency \citep{jabbarpourApplicationsComputationalIntelligence2018}.
+Small decreases in travel demand can have significant impacts on alleviating congestion and improving travel time \citep{vickreyCongestionTheoryTransport1969}.
+This, however, requires particular conditions, as congestion often occurs not only because of physical bottlenecks \citep{arnottEconomicsTrafficCongestion1994}.
 \absatz
-In that vein, a report by the International Network for Transport and Accessibility in Low Income Communities (INTALInC) highlights the need for comparative studies that match local contexts \citep{lucas2019transport}.
+In that vein, a report by the International Network for Transport and Accessibility in Low Income Communities (INTALInC) highlights the need for comparative studies that match local contexts \citep{lucasTransportSocialExclusion2019}.
 Simulations with locally calibrated data fill this gap and harness the power of big data to help understand and solve social problems.
-This would also be in line with \citet{vanderschuren2018ride}, who evaluated the potential market for ridesharing in Cape Town using the 2013 national transport survey data.
+This would also be in line with \citet{vanderschurenRidesharingPotentialMeans2018}, who evaluated the potential market for ridesharing in Cape Town using the 2013 national transport survey data.
 Their research, however, is constrained by a lack of quantitative data and relies on expert opinion alone.
 Using ABM to simulate the city transport system, however, addresses this challenge of limited data availability and opens up the possibility for an evaluation of experimental policies such as the introduction of large-scale DRT.
 % and we can investigate the author's conclusions that low income households would switch to ridesharing solutions and DRT could have a vital role to play in this regard , hence serving transport demand in the city.
 \absatz
-A simulation of Hamburg, Germany's MOIA service, a ridepooling service for up to five passengers in fully electric autonomous vehicles and varying fleet sizes and service areas \citep{KagerbauerKostorzWilkes2021_1000141282} finds that increasing the use of DRT has a positive effect on the use of public transport rather than 'cannibalising'\hypertarget{todo:lit-cannib-framework}{}\alex{this is the first time cannibalization is mentioned, should we explain the theoretical t Framework of DRT-Transit Integration vs. Cannibalization?} it, which is often a hypothetical argument against introducing DRT.
-Furthermore in their research the large fleets with autonomous vehicles lead to the lowest costs \citep{KagerbauerKostorzWilkes2021_1000141282}.
-Others \citep{Basu.2018} find that ride-pooling services serve as a complement to public transport and increase the efficiency of the overall system by serving as a feeder to the transit system.
-On the contrary, it has been highlighted that introducing on-demand services comes with the potential threat of public transport cannibalized by shared DRT \citep{Oh.2020}.
-Simulations for Jerusalem \citep{BenDor.2022}, Berlin \citep{Kaddoura.2020}, and the Rouen Normandie metropolitan area \citep{Vosooghi.2019} also indicate that cannibalization of the existing public transport sector by DRT must be avoided.\hypertarget{todo:lit-cite-kaddoura}{}\alex{Check Kaddoura.2020 citation (verify whether it supports the PT cannibalization claim).}
+A simulation of Hamburg, Germany's MOIA service, a ridepooling service for up to five passengers in fully electric autonomous vehicles and varying fleet sizes and service areas \citep{kagerbauerRidepoolingModellierungGesamtverkehrs2021} finds that increasing the use of DRT has a positive effect on the use of public transport rather than 'cannibalising'\hypertarget{todo:lit-cannib-framework}{}\alex{this is the first time cannibalization is mentioned, should we explain the theoretical t Framework of DRT-Transit Integration vs. Cannibalization?} it, which is often a hypothetical argument against introducing DRT.
+Furthermore in their research the large fleets with autonomous vehicles lead to the lowest costs \citep{kagerbauerRidepoolingModellierungGesamtverkehrs2021}.
+Others \citep{basuAutomatedMobilityonDemandVs2018} find that ride-pooling services serve as a complement to public transport and increase the efficiency of the overall system by serving as a feeder to the transit system.
+On the contrary, it has been highlighted that introducing on-demand services comes with the potential threat of public transport cannibalized by shared DRT \citep{ohAssessingImpactsAutomated2020}.
+Simulations for Jerusalem \citep{ben-dorModalShiftShared2022}, Berlin \citep{kaddouraImpactPricingService2020}, and the Rouen Normandie metropolitan area \citep{vosooghiSharedAutonomousVehicle2019} also indicate that cannibalization of the existing public transport sector by DRT must be avoided.\hypertarget{todo:lit-cite-kaddoura}{}\alex{Check Kaddoura.2020 citation (verify whether it supports the PT cannibalization claim).}
 Therefore, the introduction of 'push factors'—measures that make private car use less attractive (e.g., higher parking fees or congestion tolls)—might be necessary.
 As presented in this literature overview, there are many studies on DRT simulations and outcomes, but none focus on congestion and in particular not in the context of the Global South. \hypertarget{todo:lit-yanetsi-table}{}\yanetsi{Add a small comparison table: study · city · model · congestion? · cannibalization? · Global South?}
 This study attempts to fill this research gap.\hypertarget{todo:lit-gap-weak}{}\leif{Not clear/strong enough.}\hypertarget{todo:lit-sim-subsec}{}\leif{I think I see the reviewer's point. For a simulation paper, there is basically no critical reflection of simulation papers. I would add an entire subsection of simulation studies that debate the status quo in literature in agent-based modelling etc.}
@@ -540,9 +540,9 @@ This study attempts to fill this research gap.\hypertarget{todo:lit-gap-weak}{}\
 \leif{According to the second reviewer comment, I would try to include a new section trying to explain the transport economics/science concepts, such as cannibalization etc.}
 \yanetsi{Add a short bias table to the Method}
 To analyze the effects of significant changes to mobility services, we compare the status quo with a hypothetical case that introduces a large fleet of shared demand-responsive vehicles that Cape Town's population may use.
-Taking advantage of ABM simulations, we are able to deal well with complexity and individual decisions, which gives confidence in the predicted change in congestion we investigate \citep{ronald2015simulating}.
+Taking advantage of ABM simulations, we are able to deal well with complexity and individual decisions, which gives confidence in the predicted change in congestion we investigate \citep{ronaldSimulatingDemandresponsiveTransportation2015}.
 For this, we fall back to the open source framework MATSim that allows traffic system modeling via ABM.
-The number of cities with MATsim modeling frameworks and applications has been increasing across the world and includes Bremerhaven, Berlin, S\~{a}o Paulo, Lille Metropolis, Santiago de Chile, Z\"{u}rich, Basel, Vienna, Lagos, Casablanca, Cape Town and the San Francisco bay area \citep{schluter2021impact, maciejewski2016congestion, Kaddoura.2020, sallard2020agent, kickhofer2016creating, balac2021synthetic, diallo2021agent, ilahi2019existing, kagho2019agent, becker2018matsim, muller2021matsim, benhlima2021towards}.
+The number of cities with MATsim modeling frameworks and applications has been increasing across the world and includes Bremerhaven, Berlin, S\~{a}o Paulo, Lille Metropolis, Santiago de Chile, Z\"{u}rich, Basel, Vienna, Lagos, Casablanca, Cape Town and the San Francisco bay area \citep{schluterImpactAssessmentAutonomous2021, maciejewskiCongestionEffectsAutonomous2016, kaddouraImpactPricingService2020, sallardAgentbasedScenarioSao2020, kickhoferCreatingOpenMATSim2016, balacSyntheticPopulationState2021, dialloAgentbasedSimulationAnonymized2021, ilahiExistingUrbanTransportation2019, kaghoAgentbasedMATSimScenario2019, beckerMATSim2015Scenario2018, mullerMATSimModelVienna2021, benhlimaAgentbasedUrbanTransport2021}.
 %Literature on DRT simulation has been investigated by \citealp{ronald2015simulating}, and they highlight ABM to be a valuable tool to simulate DRT before implementing the modeled intervention.
 %ABM uses network theory and focuses on individuals in a system, which allows for interaction between operators and users. \\
 %because its highly disaggregated level of analysis allows us to investigate the effects of transport policies on travel behavior in a granular way.
@@ -551,10 +551,10 @@ The upcoming section presents a general overview of MATSim and parameters used i
 
 \hypertarget{todo:method-yanetsi-drt-mod}{}\subsection*{MATSim framework and scenario parameters}
 \yanetsi{Explain more of how DRT is modelled?}
-MATSim represents travellers in the real world as artificial agents with corresponding socio-demographic attributes and aims to mimic real-world travel patterns through an co-evolutionary algorithm \citep{nnene2023simulation}.
+MATSim represents travellers in the real world as artificial agents with corresponding socio-demographic attributes and aims to mimic real-world travel patterns through an co-evolutionary algorithm \citep{nneneSimulationbasedOptimizationApproach2023}.
 The framework simulates daily activity and mobility patterns of all agents and takes into account mode choice, departure time and route choice.
 Movement patterns of road vehicles are simulated on a network graph, which represents local infrastructure and carries attributes such as maximum free speed or road capacity.
-Interaction between agents on network links with full capacities leads to congestion, which is handled in a queue-based first-in-first-out (FIFO) principle \citep{Horni.2016}.
+Interaction between agents on network links with full capacities leads to congestion, which is handled in a queue-based first-in-first-out (FIFO) principle \citep{horniMultiAgentTransportSimulation2016}.
 \absatz
 An integral part of MATSim ability to reproduce real-world mobility patterns is the optimization of agents' behavior through a maximization of an individual utility score that takes into account the time spent at planned activities and the time and cost spent travelling from one destination to another.
 In a MATSim simulation, each agent iteratively performs a plan that expresses its preferences in terms of activities, trips and scheduling.
@@ -585,10 +585,10 @@ The term $\gamma_{d,\text{mode}(q)} \times d_{\text{travel},q}$ accounts for dis
 Additionally, a daily monetary cost $DMC_{\text{mode}} \times \lambda_{\text{mode}}$ is incurred.
 Here, $\lambda_{\text{mode}}$ is a boolean variable that equals 1 if the agent uses a particular mode for the first time on a given day and 0 otherwise.
 This fee can be interpreted as representing vehicle fixed costs or subscription fees for public transport or demand-responsive transport (DRT).
-$\beta_{\text{transfer},\text{mode}} \times x_{\text{transfer},q}$ represents a transfer penalty applied when agents must switch vehicles within a trip leg (e.g., for public transport legs) \citep{Horni.2016}.
+$\beta_{\text{transfer},\text{mode}} \times x_{\text{transfer},q}$ represents a transfer penalty applied when agents must switch vehicles within a trip leg (e.g., for public transport legs) \citep{horniMultiAgentTransportSimulation2016}.
 \absatz
 Table~\ref{Utility values} lists the mode-specific utility values and pricing parameters used for Cape Town.
-Mode-dependent utilities for agents in Cape Town were established by adjusting values of the well-established Berlin scenario \citep{Ziemke.2019} until mode share and congestion calibration targets of Cape Town were met to match local sociodemographic characteristics and travel dynamics (for further information on the calibration exercise, see section below).
+Mode-dependent utilities for agents in Cape Town were established by adjusting values of the well-established Berlin scenario \citep{ziemkeMATSimOpenBerlin2019} until mode share and congestion calibration targets of Cape Town were met to match local sociodemographic characteristics and travel dynamics (for further information on the calibration exercise, see section below).
 
 \begin{table}[H]
 \centering
@@ -623,14 +623,14 @@ The simulation outcomes should therefore be interpreted as the potential congest
 \yanetsi{Data from 2011, 2013, 2018, 2022: list the years and discuss}
 
 A synthetic scenario of Cape Town with a population sample size of 10\,\% is employed for the study.
-We derive the synthetic population from South African Census Data 2011 \citep{census2011}, the 10\,\% Public Use Sample \citep{census2011public10pct} and the Minnesota Population Center Integrated Public Use Microdata Series \citep{mpc2020}.
+We derive the synthetic population from South African Census Data 2011 \citep{statssaSouthAfricanCensus2011}, the 10\,\% Public Use Sample \citep{statssaSouthAfricanCensus2011a} and the Minnesota Population Center Integrated Public Use Microdata Series \citep{minnesotapopulationcenterIntegratedPublicUse2020}.
 For the population synthesis process we employ a multi-level iterative proportional fitting methodology.
-Furthermore, we utilize data from National Household Travel Survey 2013 \citep{nhts2013} and the Time Use Survey 2010 \citep{tus20NationalHouseholdTravelSurvey13} to assign individual mobility behaviour to the synthetic agents.
+Furthermore, we utilize data from National Household Travel Survey 2013 \citep{statssaNationalHouseholdTravel2014} and the Time Use Survey 2010 \citep{statssaTimeUseSurvey2010} to assign individual mobility behaviour to the synthetic agents.
 \absatz
-On the supply side we employ network and infrastructure data from OpenStreetMap (OSM) \citep{osm}.
+On the supply side we employ network and infrastructure data from OpenStreetMap (OSM) \citep{openstreetmapPlanetDumpRetrieved2021}.
 The network links are downscaled according to the population sample in terms of flow and storage capacities.
 Furthermore, the individual OSM IDs of the dataset are extracted and categorised into different activities such as "shopping" or "leisure".
-In addition, we use GTFS datasets from the main public transport providers in Cape Town from 2018 to model public transport \citep{transifeeds}.
+In addition, we use GTFS datasets from the main public transport providers in Cape Town from 2018 to model public transport \citep{openmobilitydataTransifeedsPublicTransit2021}.
 The capacities of the public transportation vehicles are also downscaled according to the population sample (1:10), as the adjustment of the vehicle size to the downscaled network leads to a distortion of the passenger flows.
 To avoid further distortions in the timetables of the vehicles by the other network participants and for reasons of simplification, the vehicles of Golden Arrow Bus Services (GABS), Metrorail Western Cape, MyCiTi Cape Town Integrated Rapid Transit (IRT) system and the University of Cape Town's (UCT) campus shuttle buses operate on a pseudo-network with direct aerial lines between stops and with adjusted speed limits on each route to match the timetable.
 For the modelling of informal public transport in the form of minibus taxis, the use of a pseudo-network is omitted due to the fact that the number of minibus taxis is significantly higher than in the case of formal public transport which leads to feedback effects in the traffic flow.
@@ -760,8 +760,8 @@ Car usage remains particularly high in the more affluent suburbs surrounding the
 DRT functions as a hybrid between public transportation and private car use.
 Therefore, its fares are expected to be higher than conventional public transport but lower than the full cost of driving a private car.
 We target neighborhoods with a high concentration of upper-middle-income households that have greater financial capacity to pay for a higher-quality on-demand service.
-Additionally, market-based solutions like DRT could help alleviate the lack of public infrastructure \citep{TDCIP}.
-Using data from the 2011 South African Census \citep{census2011}, we identify wards with the highest share of upper-middle-income households (annual household income between ZAR\,76,801 and ZAR\,614,400, \$13,798.24 – \$110,384.5 PPP).
+Additionally, market-based solutions like DRT could help alleviate the lack of public infrastructure \citep{transportdirectorateCOMPREHENSIVEINTEGRATEDTRANSPORT2019}.
+Using data from the 2011 South African Census \citep{statssaSouthAfricanCensus2011}, we identify wards with the highest share of upper-middle-income households (annual household income between ZAR\,76,801 and ZAR\,614,400, \$13,798.24 – \$110,384.5 PPP).
 These wards are then combined with the high car-usage wards from Step 1 to define the final DRT service area.
 \absatz
 This service area, marked by the blue boundary in Figure~\ref{fig:x_3}, covers 83.7\,\% of all origin-destination car trips recorded by TomTom, making it a well-targeted region with high car traffic, congestion, and private car usage, particularly in key business centers across the city.
@@ -812,9 +812,9 @@ In total, we evaluate 60 different scenarios based on all value combinations of 
 
 The pricing assumptions were selected to reflect realistic affordability thresholds for upper-middle-income households in Cape Town, who are more likely to adopt DRT as a viable alternative to private cars or existing ride-hailing services.
 The daily fee levels were chosen as they represent a midpoint between low-cost public transport and higher car ownership costs (the latter being more than five times as high than the former), allowing us to observe the intended mode-shifting effects without making DRT prohibitively expensive.
-For instance, a 200\,\% daily fee aligns with real-world pricing in similar contexts, such as Hamburg's MOIA service, where fares are approximately 2–3 times public transport rates to encourage uptake among affluent users \citep{KagerbauerKostorzWilkes2021_1000141282}.
+For instance, a 200\,\% daily fee aligns with real-world pricing in similar contexts, such as Hamburg's MOIA service, where fares are approximately 2–3 times public transport rates to encourage uptake among affluent users \citep{kagerbauerRidepoolingModellierungGesamtverkehrs2021}.
 The variable distance rates (45.45\,\% to 100\,\% of car km fees) enable further sensitivity analysis, specifically designed to test DRT's competitiveness below the full variable costs of cars.
-By setting rates as low as 45.45\,\% (e.g., equivalent to a subsidized or efficiency-optimized fare), we capture scenarios where DRT incentivizes shifts from private cars—whose variable costs include fuel and maintenance—while remaining attractive relative to ride-hailing services like Uber or Bolt, which often charge 80–120\,\% of car km equivalents due to unshared rides and surge pricing \citep{Tirachini2020-sr}.
+By setting rates as low as 45.45\,\% (e.g., equivalent to a subsidized or efficiency-optimized fare), we capture scenarios where DRT incentivizes shifts from private cars—whose variable costs include fuel and maintenance—while remaining attractive relative to ride-hailing services like Uber or Bolt, which often charge 80–120\,\% of car km equivalents due to unshared rides and surge pricing \citep{tirachiniRidehailingTravelBehaviour2020}.
 Higher rates (up to 100\,\% of the variable car price) simulate less subsidized operations, revealing potential thresholds where adoption drops and congestion relief diminishes. \hypertarget{todo:method-yanetsi-dispatch}{}\yanetsi{How does the DRT dispatching inside Matsim work?} \hypertarget{todo:method-yanetsi-wait}{}\yanetsi{Explain the concept of waiting time and potential pre-booking in the simulation}
 
 
@@ -876,16 +876,16 @@ More km but less congestion due to occupancy & Queues count vehicles, not passen
 \yanetsi{Say whether DRT vehicles count in the congestion measure}
 \yanetsi{Define cannibalization measures (DRT riders who came from PT; net change in PT trips and km) and report them for every scenario}
 The introduction of DRT across 60 scenarios consistently reduced aggregate daily congestion compared to the baseline scenario, where additional travel time incurred from delays constitutes the majority of total travel time.
-This aligns with findings by \citet{schluter2021impact}, who demonstrated significant reductions in congestion on rural-urban corridors through DRT implementations.
+This aligns with findings by \citet{schluterImpactAssessmentAutonomous2021}, who demonstrated significant reductions in congestion on rural-urban corridors through DRT implementations.
 Figure \ref{fig:x_6} illustrates the impact of DRT introduction on car use (measured by total cars on the road) and total congestion.
 The extent of reduction varied with DRT configuration, with scenarios featuring larger fleets and lower pricing achieving the greatest reductions, up to 28.2\,\% citywide.
 In the median scenario, congestion decreased by 12.7\,\%, while the least effective scenarios (e.g., smallest fleet sizes at highest prices) still yielded a modest 2.5\,\% reduction.
-This variability underscores that fleet size and pricing are critical levers for optimizing congestion relief potential of DRT, a point echoed by \citet{engelhardt2019quantifying} in their study on fleet optimization for shared mobility.
+This variability underscores that fleet size and pricing are critical levers for optimizing congestion relief potential of DRT, a point echoed by \citet{engelhardtQuantifyingBenefitsAutonomous2019} in their study on fleet optimization for shared mobility.
 Notably, even in less effective configurations, DRT contributed to decongestion, highlighting its robustness as a mitigation strategy.
 Scenarios with higher costs showed minimal shifts from car use, resulting in smaller congestion reductions, indicating that DRT's effectiveness hinges on its ability to compete with private cars on cost.
 Moreover, it is notable that the relative decrease in congestion often exceeds the reduction in the total number of cars on the street.
 This suggests that DRT not only reduces the number of vehicles but also enhances traffic flow efficiency.
-By optimizing routes, reducing stop-and-go traffic patterns, and potentially increasing vehicle occupancy through shared rides, DRT provides greater relief for remaining car users and improves overall traffic dynamics, a phenomenon also observed by \citet{maciejewski2016congestion} in their simulations of autonomous taxi fleets.
+By optimizing routes, reducing stop-and-go traffic patterns, and potentially increasing vehicle occupancy through shared rides, DRT provides greater relief for remaining car users and improves overall traffic dynamics, a phenomenon also observed by \citet{maciejewskiCongestionEffectsAutonomous2016} in their simulations of autonomous taxi fleets.
 
 \begin{figure}[H]
 \centering
@@ -917,7 +917,7 @@ The introduction of DRT also altered the distribution of traveled kilometers acr
 In the baseline scenario, cars accounted for the majority of traveled kilometers (roughly 44\,\%).
 Figure \ref{fig:x_8} reveals that the introduction of DRT increases public transport mileage in all scenarios, possibly because DRT enables more flexible multi-modal trips.
 Previously, car users might have been constrained to use their cars for entire round-trip journeys to avoid leaving their vehicles at intermediate destinations; with DRT, they can switch modes more easily, potentially using public transport for parts of their trip.
-This observation is consistent with \citet{Kaddoura.2020b}, who found that DRT can act as a feeder service, enhancing public transport ridership.\hypertarget{todo:res-cite-kaddoura2020b}{}\alex{Check Kaddoura.2020b citation (SAV external cost pricing paper; verify feeder/PT ridership claim).}
+This observation is consistent with \citet{kaddouraWelfareOptimalOperation2020}, who found that DRT can act as a feeder service, enhancing public transport ridership.\hypertarget{todo:res-cite-kaddoura2020b}{}\alex{Check Kaddoura.2020b citation (SAV external cost pricing paper; verify feeder/PT ridership claim).}
 Additionally, car mileage decreases in all scenarios, with reductions of up to approximately 35\,\% in the most favorable configurations.
 However, the introduction of DRT also contributes to private motorized mileage through the operation of DRT vehicles themselves.
 In some scenarios, this addition may offset the reduction in car mileage, leading to a net increase in total private motorized mileage.
@@ -938,7 +938,7 @@ The introduction of DRT also prompted notable shifts in mode choice.
 Figure \ref{fig:x_7} displays the relative occurrences of selected mode shifts across all mode changes in each scenario.
 There is no profound cannibalization of public transport by DRT.
 In most configurations, while larger DRT fleets attract some public transport users to switch to DRT, this is counterbalanced by a more substantial shift from car users to public transport, often resulting in a net increase in public transport usage.
-This finding aligns with \citet{miskolczi2021urban}, who noted enhanced connectivity in sustainable transport networks through DRT.\hypertarget{todo:res-cite-miskolczi}{}\alex{Check miskolczi2021urban (scenario review, not an empirical DRT connectivity study).}
+This finding aligns with \citet{miskolcziUrbanMobilityScenarios2021}, who noted enhanced connectivity in sustainable transport networks through DRT.\hypertarget{todo:res-cite-miskolczi}{}\alex{Check miskolczi2021urban (scenario review, not an empirical DRT connectivity study).}
 At a fixed pricing level, fleet size has a negligible impact on the attractiveness of DRT for public transport users, suggesting that pricing plays a more critical role in mode choice for this group.
 For car users, an increase in DRT fleet size leads to a higher proportion of switches from cars to DRT, although this effect diminishes in scenarios with higher DRT pricing.
 Interestingly, in scenarios with the most expensive distance fares for DRT, the predominant mode switch is from cars to public transport, a favorable outcome for reducing car dependency.
@@ -958,7 +958,7 @@ The data indicate that additional mileage, or `dead mileage', accounts for rough
 However, shared rides, where multiple passengers are transported simultaneously, constitute between 25\,\% and 40\,\% of DRT trips, depending on the pricing level.
 This suggests that the inefficiency introduced by dead mileage is largely offset by the efficiency gains from ride-sharing.
 Furthermore, even rides with a single passenger may involve detours to pick up additional passengers, thereby reducing the overall dead mileage per trip.
-These findings highlight the importance of optimizing DRT operations to maximize shared rides and minimize empty vehicle travel, which is crucial for enhancing the system's efficiency and environmental benefits, as also emphasized by \citet{engelhardt2019quantifying}.
+These findings highlight the importance of optimizing DRT operations to maximize shared rides and minimize empty vehicle travel, which is crucial for enhancing the system's efficiency and environmental benefits, as also emphasized by \citet{engelhardtQuantifyingBenefitsAutonomous2019}.
 
 \begin{figure}[H]
 \centering
@@ -996,7 +996,7 @@ However, public transport trips in or between service areas experienced an incre
 This increase may stem from heightened demand for public transport, driven by mode shifts from cars (Figure \ref{fig:x_7}), which could overload routes or lead to longer waiting times.
 Additionally, in expensive DRT scenarios, increased congestion within service areas (Figure \ref{fig:x_10}) may delay public transport vehicles, further contributing to extended travel times.
 These findings suggest that while DRT enhances travel efficiency for cars and some public transport users, operational challenges in high-demand service areas require attention to maintain public transport reliability.
-Similar mixed results on travel times have been reported by \citet{reck2020shared}, who noted that public transport impacts vary depending on integration levels.
+Similar mixed results on travel times have been reported by \citet{reckSharedMicromobilityZurich2020}, who noted that public transport impacts vary depending on integration levels.
 
 \begin{figure}[H]
 \centering
@@ -1028,7 +1028,7 @@ DRT could add capacity that public transport does not provide, and at the same t
 However, the introduction of DRT also adds to private motorized mileage, which could have environmental implications, though these are mitigated by the efficiency of shared rides and the potential for electric DRT fleets.
 \absatz
 Ride-hailing services such as Uber and Bolt, which hold licenses to operate in Cape Town, were not explicitly modeled in this study to focus on DRT as a shared, efficiency-oriented alternative.
-These services typically feature pricing skewed toward car costs (often 100\,\% or more of variable car fees), unshared rides, and significant dead mileage, which can worsen congestion rather than alleviate it \citep{Erhardt2019-rs, Tirachini2020-sr}.
+These services typically feature pricing skewed toward car costs (often 100\,\% or more of variable car fees), unshared rides, and significant dead mileage, which can worsen congestion rather than alleviate it \citep{erhardtTransportationNetworkCompanies2019, tirachiniRidehailingTravelBehaviour2020}.
 By positioning DRT at lower price points (e.g., 45.45–75\,\% of car km fees), our scenarios demonstrate how DRT could compete with ride-hailing by attracting car users to a more sustainable option, potentially reducing overall vehicle kilometers and congestion.
 Future iterations of the model could incorporate ride-hailing to simulate competitive dynamics, as their inclusion might influence optimal DRT fleet sizes (e.g., requiring larger fleets to offset ride-hailing's market share) and pricing (e.g., to undercut unshared services).
 \absatz
@@ -1040,7 +1040,7 @@ This targeted impact suggests that strategically deploying DRT in high-traffic z
 While our study provides valuable insights into DRT's potential in Cape Town, several limitations should be acknowledged.
 First, while pricing assumptions draw on empirical references like MOIA's fare structure, they may overlook dynamic costing factors such as fluctuating subsidies, maintenance expenses, or inflation-adjusted long-term viability in a South African context.
 Second, our approach assumes higher adoption in predefined upper-middle-income areas, but it may not fully capture real-world behavioural barriers to DRT uptake.
-Residents in Cape Town often exhibit a strong preference for private cars even in congested conditions, driven by distrust in shared systems \citep{Konig2018-pe}.\hypertarget{todo:disc-cite-konig}{}\alex{Check/replace Konig2018-pe (German ridepooling conjoint study does not support Cape Town private-car preference/distrust claim; cf. Dolins2021, Lavieri.2019).}
+Residents in Cape Town often exhibit a strong preference for private cars even in congested conditions, driven by distrust in shared systems \citep{konigAnalyzingUrbanResidents2018}.\hypertarget{todo:disc-cite-konig}{}\alex{Check/replace Konig2018-pe (German ridepooling conjoint study does not support Cape Town private-car preference/distrust claim; cf. Dolins2021, Lavieri.2019).}
 These psychological factors, well-documented in the mobility literature and widely recognised by local experts, could result in smaller mode shifts than simulated.
 The presented congestion reductions are therefore conditional on successful trust-building measures (e.g., pilot programmes, safety certifications, or communication campaigns) that go beyond pure price and fleet-size incentives.
 Third, we did not analyze the effect of DRT as an efficient "first-mile/last-mile" connector.
